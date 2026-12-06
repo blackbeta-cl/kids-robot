@@ -5,7 +5,7 @@ fastapi==0.162.5
 uvicorn==0.54.0
 requests==2.34.2
 faster-whisper==1.2.1
-edge-tts==7.3.1
+edge-tts==7.4.2
 soundfile==0.14.0
 numpy==2.5.4
 pyserial==3.5        # puente.py lo importa siempre, aunque en el servidor no haya puerto serie (SERIAL_PORT vacío/inexistente)
